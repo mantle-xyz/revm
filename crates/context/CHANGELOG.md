@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.0.1](https://github.com/mantle-xyz/revm/compare/revm-context-v41.0.0...revm-context-v41.0.1) - 2026-12-09
+
+### Fixed
+
+- *(ee/handler)* compile failed-deposit logs change under no_std + tests
+- *(op-revm)* persist BVM_ETH mint log on failed deposit receipts
+- use access list to decide if slot is cold ([#3149](https://github.com/mantle-xyz/revm/pull/3149))
+
+### Other
+
+- *(context)* drop the EIP-7825 tx-gas-cap patch, move the override downstream
+- merge bluealloy/revm v113 (41.0.0)
+- Merge origin/main into mantle-elysium
+- Merge tag 'v98' into merge-upstream-v98
+- tag v98 op-revm 12.0.2
+- tag v97 revm v31.0.1
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-context-v18.0.3...revm-context-v41.0.0) - 2026-06-11
 
 ### Added

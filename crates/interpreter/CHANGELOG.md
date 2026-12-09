@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.1.0](https://github.com/mantle-xyz/revm/compare/revm-interpreter-v41.0.0...revm-interpreter-v41.1.0) - 2026-12-09
+
+### Added
+
+- *(revm)* merge upstream bluealloy/revm v107 (revm 38.0.0) for Elysium upgrade
+
+### Fixed
+
+- *(interpreter)* make Gas::set_limit const to match v113's sibling setters
+- *(docs)* escape remaining [MANTLE] markers and fix a private-method link
+- *(op-revm)* address PR review findings for v107 merge
+
+### Other
+
+- merge bluealloy/revm v113 (41.0.0)
+- *(op-revm)* remove op-revm from this fork ahead of the v113 bump
+- v107 release prep
+- pass reservoir into `first_frame_input` ([#3578](https://github.com/mantle-xyz/revm/pull/3578))
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-interpreter-v37.0.3...revm-interpreter-v41.0.0) - 2026-06-11
 
 ### Added

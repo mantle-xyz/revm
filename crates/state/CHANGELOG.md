@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.0.1](https://github.com/mantle-xyz/revm/compare/revm-state-v41.0.0...revm-state-v41.0.1) - 2026-12-09
+
+### Other
+
+- *(state)* use CodeChange accessors ([#3916](https://github.com/mantle-xyz/revm/pull/3916))
+- merge bluealloy/revm v113 (41.0.0)
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-state-v12.0.1...revm-state-v41.0.0) - 2026-06-11
 
 ### Added

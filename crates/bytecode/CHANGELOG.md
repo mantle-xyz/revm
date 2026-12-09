@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.0.1](https://github.com/mantle-xyz/revm/compare/revm-bytecode-v41.0.0...revm-bytecode-v41.0.1) - 2026-12-09
+
+### Other
+
+- update Cargo.toml dependencies
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-bytecode-v11.0.1...revm-bytecode-v41.0.0) - 2026-06-11
 
 ### Fixed

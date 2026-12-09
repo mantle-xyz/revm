@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.1.0](https://github.com/mantle-xyz/revm/compare/revm-database-v41.0.0...revm-database-v41.1.0) - 2026-12-09
+
+### Added
+
+- *(revm)* merge upstream bluealloy/revm v107 (revm 38.0.0) for Elysium upgrade
+
+### Fixed
+
+- *(ci)* unbreak docs, clippy and typos jobs
+
+### Other
+
+- merge bluealloy/revm v113 (41.0.0)
+- cargo fmt && cargo clippy --fix
+- v107 release prep
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-database-v15.0.2...revm-database-v41.0.0) - 2026-06-11
 
 ### Added

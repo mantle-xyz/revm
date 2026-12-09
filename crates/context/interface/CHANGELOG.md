@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [41.0.1](https://github.com/mantle-xyz/revm/compare/revm-context-interface-v41.0.0...revm-context-interface-v41.0.1) - 2026-12-09
+
+### Fixed
+
+- *(ee/handler)* compile failed-deposit logs change under no_std + tests
+- *(op-revm)* persist BVM_ETH mint log on failed deposit receipts
+
+### Other
+
+- merge bluealloy/revm v113 (41.0.0)
+- Merge origin/main into mantle-elysium
+- tag v97 revm v31.0.1
+
 ## [41.0.0](https://github.com/bluealloy/revm/compare/revm-context-interface-v19.0.3...revm-context-interface-v41.0.0) - 2026-06-11
 
 ### Added
